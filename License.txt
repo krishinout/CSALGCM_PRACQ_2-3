@@ -1,0 +1,21 @@
+Copyright (c) 2026 Maricon Danieles, Krisha Geane Suazon
+
+CSALGCM Practical Quiz Submission License
+
+This software, including the source code, dataset, and generated results, was 
+developed as an academic submission for the CSALGCM course. 
+
+1. Academic Use: The codebase and results is provided "as is" strictly for academic 
+evaluation and educational purposes. 
+
+2. Permissions: You are free to use, copy, modify, merge, and distribute 
+the codebase and results of this project for personal, educational, 
+or non-commercial purposes. 
+
+3. Conditions: Any use, distribution, or modification of this contents of this project 
+must clearly retain this copyright notice and give proper credit to the original 
+authors. You may not claim this work as your own or use it for commercial profit without 
+explicit permission.
+
+4. Liability: In no event shall the authors be liable for any claim, damages, 
+or other liability arising from the use of this Project.
